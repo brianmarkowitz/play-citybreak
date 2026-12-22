@@ -421,8 +421,9 @@ body {
   user-select: none;
 }
 #sting.ready #gate { cursor: pointer; }
-/* The game's own button styles arrive partway through. Nothing here may change. */
-#gate button { text-transform: none; filter: none; pointer-events: auto; }
+/* The game's own styles arrive partway through. Nothing here may change. */
+#gate, #gate button { text-transform: none; }
+#gate button { filter: none; pointer-events: auto; }
 #gate > :not(canvas) { transition: opacity .25s ease; }
 #sting.opened #gate > :not(canvas) { opacity: 0; }
 /* The whole screen is the start button. Its label sits on the water. */
